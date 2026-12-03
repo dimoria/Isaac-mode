@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  УВАГА: назви атрибутів звірити з оригінальним content/players.xml
+  (розпакований resources гри або приклад мода). Стати, предмети і серця
+  свідомо винесені в main.lua, щоб XML лишався мінімальним.
+  Порчена версія: у Lua шукається через Isaac.GetPlayerTypeByName(name, true).
+-->
+<players>
+    <!-- Білосніжка -->
+    <player name="Snow White"  skin="character_snow_white"          hair="character_whiteshair" />
+    <player name="Snow White"  skin="character_snow_white_tainted"  hair="character_whiteshair_tainted" tainted="true" />
+
+    <!-- Мулан -->
+    <player name="Mulan"       skin="character_mulan"               hair="character_mulanhair" />
+    <player name="Mulan"       skin="character_mulan_tainted"       hair="character_mulanhair_tainted" tainted="true" />
+
+    <!-- Тіана -->
+    <player name="Tiana"       skin="character_tiana"               hair="character_tianahair" />
+    <player name="Tiana"       skin="character_tiana_tainted"       hair="character_tianahair_tainted" tainted="true" />
+
+    <!-- Ельза -->
+    <player name="Elsa"        skin="character_elsa"                hair="character_elsahair" />
+    <player name="Elsa"        skin="character_elsa_tainted"        hair="character_elsahair_tainted" tainted="true" />
+
+    <!-- Бель -->
+    <player name="Belle"       skin="character_belle"               hair="character_bellehair" />
+    <player name="Belle"       skin="character_belle_tainted"       hair="character_bellehair_tainted" tainted="true" />
+</players>

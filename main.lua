@@ -1,0 +1,172 @@
+local mod = RegisterMod("Disney Princesses of the Basement", 1)
+local game = Game()
+
+------------------------------------------------------------
+-- 1. ID персонажів (беруться з content/players.xml)
+------------------------------------------------------------
+local function pt(name, tainted)
+    local id = Isaac.GetPlayerTypeByName(name, tainted)
+    if id == -1 then
+        Isaac.DebugString("[Princesses] Player not found: " .. name .. (tainted and " (tainted)" or ""))
+    end
+    return id
+end
+
+local P = {
+    SNOW_WHITE   = pt("Snow White", false), SNOW_WHITE_T = pt("Snow White", true),
+    MULAN        = pt("Mulan", false),      MULAN_T      = pt("Mulan", true),
+    TIANA        = pt("Tiana", false),      TIANA_T      = pt("Tiana", true),
+    ELSA         = pt("Elsa", false),       ELSA_T       = pt("Elsa", true),
+    BELLE        = pt("Belle", false),      BELLE_T      = pt("Belle", true),
+}
+
+------------------------------------------------------------
+-- 2. Допоміжні функції
+------------------------------------------------------------
+-- Випадкова активна книга. Спершу пробуємо тег "book" з ItemConfig,
+-- якщо тегів нема - беремо ручний список.
+local FALLBACK_BOOKS = {
+    CollectibleType.COLLECTIBLE_BOOK_OF_BELIAL,
+    CollectibleType.COLLECTIBLE_BOOK_OF_SHADOWS,
+    CollectibleType.COLLECTIBLE_BOOK_OF_SIN,
+    CollectibleType.COLLECTIBLE_BOOK_REVELATIONS,
+    CollectibleType.COLLECTIBLE_BOOK_OF_SECRETS,
+    CollectibleType.COLLECTIBLE_BOOK_OF_THE_DEAD,
+    CollectibleType.COLLECTIBLE_NECRONOMICON,
+    CollectibleType.COLLECTIBLE_BIBLE,
+    CollectibleType.COLLECTIBLE_SATANIC_BIBLE,
+    CollectibleType.COLLECTIBLE_MONSTER_MANUAL,
+    CollectibleType.COLLECTIBLE_TELEPATHY_BOOK,
+    CollectibleType.COLLECTIBLE_ANARCHIST_COOKBOOK,
+}
+
+local function getBookList()
+    local books = {}
+    local cfg = Isaac.GetItemConfig()
+    if ItemConfig.TAG_BOOK then
+        for id = 1, cfg:GetCollectibles().Size - 1 do
+            local item = cfg:GetCollectible(id)
+            if item and item.Type == ItemType.ITEM_ACTIVE
+               and item:HasTags(ItemConfig.TAG_BOOK) and not item.Hidden then
+                books[#books + 1] = id
+            end
+        end
+    end
+    if #books == 0 then books = FALLBACK_BOOKS end
+    return books
+end
+
+local function giveRandomBook(player)
+    local books = getBookList()
+    local rng = RNG()
+    rng:SetSeed(game:GetSeeds():GetStartSeed(), 35)
+    player:AddCollectible(books[rng:RandomInt(#books) + 1])
+end
+
+local function giveRandomCards(player, count)
+    local rng = RNG()
+    rng:SetSeed(game:GetSeeds():GetStartSeed(), 35)
+    for i = 1, count do
+        local card = game:GetItemPool():GetCard(rng:Next(), true, false, false)
+        if i == 1 then
+            player:AddCard(card)
+        else -- слот кишені один, тож решту кладемо поруч на підлогу
+            Isaac.Spawn(EntityType.ENTITY_PICKUP, PickupVariant.PICKUP_TAROTCARD, card,
+                Isaac.GetFreeNearPosition(player.Position, 40), Vector(0, 0), nil)
+        end
+    end
+end
+
+local function setHealth(player, containers, halfHearts)
+    player:AddSoulHearts(-player:GetSoulHearts())
+    player:AddMaxHearts(containers * 2 - player:GetMaxHearts())
+    player:AddHearts(halfHearts - player:GetHearts())
+end
+
+------------------------------------------------------------
+-- 3. Конфіг персонажів
+--    items/trinkets: стартові предмети; luck: бонус до вдачі;
+--    damageMult: множник урону; onInit: довільна логіка на старті.
+------------------------------------------------------------
+local CHARACTERS = {}
+local function define(id, cfg) if id ~= -1 then CHARACTERS[id] = cfg end end
+
+-- Білосніжка
+define(P.SNOW_WHITE, {
+    -- TODO: заміни на свого фамільяра "лісові звірі"
+    items = { CollectibleType.COLLECTIBLE_BROTHER_BOBBY },
+})
+define(P.SNOW_WHITE_T, {
+    -- TODO: заміни на кастомне "Отруйне яблуко"
+    items = { CollectibleType.COLLECTIBLE_SCORPIO },
+})
+
+-- Мулан
+define(P.MULAN, {
+    items = { CollectibleType.COLLECTIBLE_SPIRIT_SWORD },
+})
+define(P.MULAN_T, {
+    luck = -1,
+    trinkets = { TrinketType.TRINKET_PURPLE_HEART }, -- більше чемпіонів = складніше
+})
+
+-- Тіана
+define(P.TIANA, {
+    coins = 15, keys = 1, luck = 1,
+})
+define(P.TIANA_T, {
+    luck = -2,
+    onInit = function(player) giveRandomCards(player, 2) end,
+})
+
+-- Ельза
+define(P.ELSA, {
+    items = { CollectibleType.COLLECTIBLE_URANUS },
+})
+define(P.ELSA_T, {
+    items = { CollectibleType.COLLECTIBLE_URANUS },
+    damageMult = 1.5, luck = -2,
+    onInit = function(player) setHealth(player, 1, 1) end, -- 1 контейнер, половина серця
+})
+
+-- Бель
+define(P.BELLE, {
+    onInit = giveRandomBook,
+})
+define(P.BELLE_T, {
+    -- TODO: артефакт-дзеркало (кастомний предмет)
+})
+
+------------------------------------------------------------
+-- 4. Видача стартового набору (тільки на новому забігу)
+------------------------------------------------------------
+mod:AddCallback(ModCallbacks.MC_POST_GAME_STARTED, function(_, isContinued)
+    if isContinued then return end
+    for i = 0, game:GetNumPlayers() - 1 do
+        local player = Isaac.GetPlayer(i)
+        local cfg = CHARACTERS[player:GetPlayerType()]
+        if cfg then
+            for _, id in ipairs(cfg.items or {}) do player:AddCollectible(id) end
+            for _, id in ipairs(cfg.trinkets or {}) do player:AddTrinket(id) end
+            if cfg.coins then player:AddCoins(cfg.coins) end
+            if cfg.keys  then player:AddKeys(cfg.keys) end
+            if cfg.bombs then player:AddBombs(cfg.bombs) end
+            if cfg.onInit then cfg.onInit(player) end
+            player:AddCacheFlags(CacheFlag.CACHE_ALL)
+            player:EvaluateItems()
+        end
+    end
+end)
+
+------------------------------------------------------------
+-- 5. Стати (вдача, урон)
+------------------------------------------------------------
+mod:AddCallback(ModCallbacks.MC_EVALUATE_CACHE, function(_, player, flag)
+    local cfg = CHARACTERS[player:GetPlayerType()]
+    if not cfg then return end
+    if flag == CacheFlag.CACHE_LUCK and cfg.luck then
+        player.Luck = player.Luck + cfg.luck
+    elseif flag == CacheFlag.CACHE_DAMAGE and cfg.damageMult then
+        player.Damage = player.Damage * cfg.damageMult
+    end
+end)
