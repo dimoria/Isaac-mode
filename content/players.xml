@@ -1,15 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Every player needs portrait / bigportrait / nameimage, or the game crashes on launch.
-  For now they point at Isaac's vanilla images - replace with your own PNGs later
-  (put them in resources/gfx/ui/boss/ and resources/gfx/ui/stage/).
-  Tainted version: bSkinParent="<normal name>".
-  Only add a character here once its skin PNG exists in resources/gfx/characters/costumes/.
-  PLACEHOLDER skins (greyscale copies, replace with real art):
+  УВАГА: перед змінами звіряйте назви атрибутів з оригінальним content/players.xml
+  (розпакований resources гри або приклад мода). Стартові предмети і бонуси до статів
+  свідомо винесені в main.lua, щоб XML лишався мінімальним.
+  Порчена версія: у Lua шукається через Isaac.GetPlayerTypeByName(name, true).
+
+  Кожному персу потрібен portrait / bigportrait / nameimage, інакше гра крашиться на запуску.
+  Поки що вони вказують на ванільні картинки Ісаака. Коли будуть свої PNG, кладіть їх
+  у resources/gfx/ui/boss/ і resources/gfx/ui/stage/ та оновлюйте назви тут.
+  Порчена версія: bSkinParent="<ім'я звичайної версії>" (саме так, з великими S і P,
+  інакше гра це ігнорує).
+  Нового перса додаємо сюди тільки тоді, коли його PNG скіна вже лежить
+  у resources/gfx/characters/costumes/.
+  Щоб перс з'явився в меню вибору, потрібна його анімація (з тим самим name) у
+  content/gfx/charactermenu.anm2 і content/gfx/characterportraits.anm2.
+  ЗАГЛУШКИ скінів названі *.placeholder.png (сірі копії). Коли додаєте справжній арт:
+  збережіть його без ".placeholder" і оновіть skin="" нижче. Зараз заглушки в:
     character_elsa_tainted, character_mulan(_tainted), character_tiana(_tainted), character_belle(_tainted)
 -->
 <players root="gfx/characters/costumes/" portraitroot="gfx/ui/boss/" bigportraitroot="gfx/ui/stage/" nameimageroot="gfx/ui/boss/">
-    <!-- Snow White -->
+    <!-- Білосніжка -->
     <player name="Snow White" skin="character_snow_white.png"
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
@@ -17,35 +27,35 @@
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 
-    <!-- Mulan -->
-    <player name="Mulan" skin="character_mulan.png"
+    <!-- Мулан -->
+    <player name="Mulan" skin="character_mulan.placeholder.png"
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
-    <player name="Mulan" skin="character_mulan_tainted.png" bSkinParent="Mulan"
-            portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
-            costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
-
-    <!-- Tiana -->
-    <player name="Tiana" skin="character_tiana.png"
-            portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
-            costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
-    <player name="Tiana" skin="character_tiana_tainted.png" bSkinParent="Tiana"
+    <player name="Mulan" skin="character_mulan_tainted.placeholder.png" bSkinParent="Mulan"
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 
-    <!-- Elsa -->
+    <!-- Тіана -->
+    <player name="Tiana" skin="character_tiana.placeholder.png"
+            portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
+            costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
+    <player name="Tiana" skin="character_tiana_tainted.placeholder.png" bSkinParent="Tiana"
+            portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
+            costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
+
+    <!-- Ельза -->
     <player name="Elsa" skin="character_elsa.png"
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
-    <player name="Elsa" skin="character_elsa_tainted.png" bSkinParent="Elsa"
+    <player name="Elsa" skin="character_elsa_tainted.placeholder.png" bSkinParent="Elsa"
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 
-    <!-- Belle -->
-    <player name="Belle" skin="character_belle.png"
+    <!-- Бель -->
+    <player name="Belle" skin="character_belle.placeholder.png"
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
-    <player name="Belle" skin="character_belle_tainted.png" bSkinParent="Belle"
+    <player name="Belle" skin="character_belle_tainted.placeholder.png" bSkinParent="Belle"
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 </players>
