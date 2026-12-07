@@ -1,0 +1,5 @@
+<costumes anm2root="gfx/characters/">
+    <!-- Зачіски принцес. type="none" = null-костюм, вішається з main.lua через player:AddNullCostume -->
+    <costume anm2path="character_snow_white_hair.anm2" type="none" />
+    <costume anm2path="character_elsa_hair.anm2" type="none" />
+</costumes>
