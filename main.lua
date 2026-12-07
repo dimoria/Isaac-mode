@@ -86,17 +86,31 @@ end
 ------------------------------------------------------------
 -- 3. Конфіг персонажів
 --    items/trinkets: стартові предмети; luck: бонус до вдачі;
---    damageMult: множник урону; onInit: довільна логіка на старті.
+--    damageMult: множник урону; onInit: довільна логіка на старті;
+--    hair: null-костюм зачіски (з content/costumes2.xml).
 ------------------------------------------------------------
+-- Зачіски. -1 = костюм не знайдено (немає запису в content/costumes2.xml).
+local function costume(path)
+    local id = Isaac.GetCostumeIdByPath(path)
+    if id == -1 then Isaac.DebugString("[Princesses] Costume not found: " .. path) end
+    return id
+end
+local HAIR = {
+    SNOW_WHITE = costume("gfx/characters/character_snow_white_hair.anm2"),
+    ELSA       = costume("gfx/characters/character_elsa_hair.anm2"),
+}
+
 local CHARACTERS = {}
 local function define(id, cfg) if id ~= -1 then CHARACTERS[id] = cfg end end
 
 -- Білосніжка
 define(P.SNOW_WHITE, {
+    hair = HAIR.SNOW_WHITE,
     -- TODO: заміни на свого фамільяра "лісові звірі"
     items = { CollectibleType.COLLECTIBLE_BROTHER_BOBBY },
 })
 define(P.SNOW_WHITE_T, {
+    hair = HAIR.SNOW_WHITE,
     -- TODO: заміни на кастомне "Отруйне яблуко"
     items = { CollectibleType.COLLECTIBLE_SCORPIO },
 })
@@ -121,9 +135,11 @@ define(P.TIANA_T, {
 
 -- Ельза
 define(P.ELSA, {
+    hair = HAIR.ELSA,
     items = { CollectibleType.COLLECTIBLE_URANUS },
 })
 define(P.ELSA_T, {
+    hair = HAIR.ELSA,
     items = { CollectibleType.COLLECTIBLE_URANUS },
     damageMult = 1.5, luck = -2,
     onInit = function(player) setHealth(player, 1, 1) end, -- 1 контейнер, половина серця
@@ -159,7 +175,29 @@ mod:AddCallback(ModCallbacks.MC_POST_GAME_STARTED, function(_, isContinued)
 end)
 
 ------------------------------------------------------------
--- 5. Стати (вдача, урон)
+-- 5. Зачіски (null-костюми)
+--    Вішаємо при появі гравця і ще раз у кожній новій кімнаті:
+--    костюми предметів можуть перекрити зачіску.
+------------------------------------------------------------
+local function applyHair(player)
+    local cfg = CHARACTERS[player:GetPlayerType()]
+    if cfg and cfg.hair and cfg.hair ~= -1 then
+        player:AddNullCostume(cfg.hair)
+    end
+end
+
+mod:AddCallback(ModCallbacks.MC_POST_PLAYER_INIT, function(_, player)
+    applyHair(player)
+end)
+
+mod:AddCallback(ModCallbacks.MC_POST_NEW_ROOM, function()
+    for i = 0, game:GetNumPlayers() - 1 do
+        applyHair(Isaac.GetPlayer(i))
+    end
+end)
+
+------------------------------------------------------------
+-- 6. Стати (вдача, урон)
 ------------------------------------------------------------
 mod:AddCallback(ModCallbacks.MC_EVALUATE_CACHE, function(_, player, flag)
     local cfg = CHARACTERS[player:GetPlayerType()]
