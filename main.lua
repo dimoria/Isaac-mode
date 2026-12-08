@@ -88,6 +88,8 @@ end
 --    items/trinkets: стартові предмети; luck: бонус до вдачі;
 --    damageMult: множник урону; onInit: довільна логіка на старті;
 --    hair: null-костюм зачіски (з content/costumes2.xml).
+--    hideCostumes: предмети, чий костюм знімаємо, щоб він не закривав
+--          одяг зі скіна (сам предмет при цьому працює).
 ------------------------------------------------------------
 -- Зачіски. -1 = костюм не знайдено (немає запису в content/costumes2.xml).
 local function costume(path)
@@ -98,6 +100,7 @@ end
 local HAIR = {
     SNOW_WHITE = costume("gfx/characters/character_snow_white_hair.anm2"),
     ELSA       = costume("gfx/characters/character_elsa_hair.anm2"),
+    ELSA_T     = costume("gfx/characters/character_elsa_hair_tainted.anm2"),
 }
 
 local CHARACTERS = {}
@@ -137,10 +140,12 @@ define(P.TIANA_T, {
 define(P.ELSA, {
     hair = HAIR.ELSA,
     items = { CollectibleType.COLLECTIBLE_URANUS },
+    hideCostumes = { CollectibleType.COLLECTIBLE_URANUS }, -- інакше костюм ховає сукню
 })
 define(P.ELSA_T, {
-    hair = HAIR.ELSA,
+    hair = HAIR.ELSA_T,
     items = { CollectibleType.COLLECTIBLE_URANUS },
+    hideCostumes = { CollectibleType.COLLECTIBLE_URANUS },
     damageMult = 1.5, luck = -2,
     onInit = function(player) setHealth(player, 1, 1) end, -- 1 контейнер, половина серця
 })
@@ -156,6 +161,8 @@ define(P.BELLE_T, {
 ------------------------------------------------------------
 -- 4. Видача стартового набору (тільки на новому забігу)
 ------------------------------------------------------------
+local applyHair -- визначена нижче, в розділі 5
+
 mod:AddCallback(ModCallbacks.MC_POST_GAME_STARTED, function(_, isContinued)
     if isContinued then return end
     for i = 0, game:GetNumPlayers() - 1 do
@@ -170,19 +177,25 @@ mod:AddCallback(ModCallbacks.MC_POST_GAME_STARTED, function(_, isContinued)
             if cfg.onInit then cfg.onInit(player) end
             player:AddCacheFlags(CacheFlag.CACHE_ALL)
             player:EvaluateItems()
+            applyHair(player) -- зняти костюми щойно виданих предметів
         end
     end
 end)
 
 ------------------------------------------------------------
--- 5. Зачіски (null-костюми)
+-- 5. Зачіски (null-костюми) і зняття костюмів предметів
 --    Вішаємо при появі гравця і ще раз у кожній новій кімнаті:
---    костюми предметів можуть перекрити зачіску.
+--    костюми предметів можуть перекрити зачіску чи одяг зі скіна.
 ------------------------------------------------------------
-local function applyHair(player)
+function applyHair(player)
     local cfg = CHARACTERS[player:GetPlayerType()]
-    if cfg and cfg.hair and cfg.hair ~= -1 then
-        player:AddNullCostume(cfg.hair)
+    if not cfg then return end
+    if cfg.hair and cfg.hair ~= -1 then player:AddNullCostume(cfg.hair) end
+    local itemConfig = Isaac.GetItemConfig()
+    for _, id in ipairs(cfg.hideCostumes or {}) do
+        if player:HasCollectible(id) then
+            player:RemoveCostume(itemConfig:GetCollectible(id))
+        end
     end
 end
 
