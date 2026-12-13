@@ -101,6 +101,8 @@ local HAIR = {
     SNOW_WHITE = costume("gfx/characters/character_snow_white_hair.anm2"),
     ELSA       = costume("gfx/characters/character_elsa_hair.anm2"),
     ELSA_T     = costume("gfx/characters/character_elsa_hair_tainted.anm2"),
+    TIANA      = costume("gfx/characters/character_tiana_hair.anm2"),
+    TIANA_T    = costume("gfx/characters/character_tiana_hair_tainted.anm2"),
 }
 
 local CHARACTERS = {}
@@ -129,9 +131,11 @@ define(P.MULAN_T, {
 
 -- Тіана
 define(P.TIANA, {
+    hair = HAIR.TIANA,
     coins = 15, keys = 1, luck = 1,
 })
 define(P.TIANA_T, {
+    hair = HAIR.TIANA_T,
     luck = -2,
     onInit = function(player) giveRandomCards(player, 2) end,
 })

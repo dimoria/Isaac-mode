@@ -16,7 +16,7 @@
   content/gfx/charactermenu.anm2 і content/gfx/characterportraits.anm2.
   ЗАГЛУШКИ скінів названі *.placeholder.png (сірі копії). Коли додаєте справжній арт:
   збережіть його без ".placeholder" і оновіть skin="" нижче. Зараз заглушки в:
-    character_mulan(_tainted), character_tiana(_tainted), character_belle(_tainted)
+    character_mulan(_tainted)
 -->
 <players root="gfx/characters/costumes/" portraitroot="gfx/ui/boss/" bigportraitroot="gfx/ui/stage/" nameimageroot="gfx/ui/boss/">
     <!-- Білосніжка -->
@@ -36,10 +36,10 @@
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 
     <!-- Тіана -->
-    <player name="Tiana" skin="character_tiana.placeholder.png"
+    <player name="Tiana" skin="character_tiana.png"
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
-    <player name="Tiana" skin="character_tiana_tainted.placeholder.png" bSkinParent="Tiana"
+    <player name="Tiana" skin="character_tiana_tainted.png" bSkinParent="Tiana"
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 
@@ -52,10 +52,10 @@
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 
     <!-- Бель -->
-    <player name="Belle" skin="character_belle.placeholder.png"
+    <player name="Belle" skin="character_belle.png"
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
-    <player name="Belle" skin="character_belle_tainted.placeholder.png" bSkinParent="Belle"
+    <player name="Belle" skin="character_belle_tainted.png" bSkinParent="Belle"
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 </players>
