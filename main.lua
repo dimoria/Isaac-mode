@@ -18,7 +18,7 @@ local P = {
     TIANA        = pt("Tiana", false),      TIANA_T      = pt("Tiana", true),
     ELSA         = pt("Elsa", false),       ELSA_T       = pt("Elsa", true),
     BELLE        = pt("Belle", false),      BELLE_T      = pt("Belle", true),
-    VANELLOPE    = pt("Vanellope", false),
+    VANELLOPE    = pt("Vanellope", false),  VANELLOPE_T  = pt("Vanellope", true),
 }
 
 ------------------------------------------------------------
@@ -174,6 +174,10 @@ define(P.VANELLOPE, {
     damageAdd = 0.19, -- 3.69 замість базових 3.5
     luck = 0.67,
     electricTears = true,
+})
+define(P.VANELLOPE_T, {
+    -- скін поки заглушка (*.placeholder.png), тож без зачіски
+    items = { CollectibleType.COLLECTIBLE_MISSING_NO },
 })
 
 ------------------------------------------------------------
