@@ -18,6 +18,7 @@ local P = {
     TIANA        = pt("Tiana", false),      TIANA_T      = pt("Tiana", true),
     ELSA         = pt("Elsa", false),       ELSA_T       = pt("Elsa", true),
     BELLE        = pt("Belle", false),      BELLE_T      = pt("Belle", true),
+    VANELLOPE    = pt("Vanellope", false),
 }
 
 ------------------------------------------------------------
@@ -86,7 +87,8 @@ end
 ------------------------------------------------------------
 -- 3. Конфіг персонажів
 --    items/trinkets: стартові предмети; luck: бонус до вдачі;
---    damageMult: множник урону; onInit: довільна логіка на старті;
+--    damageMult: множник урону; damageAdd: плоский бонус до урону;
+--    electricTears: електричні сльози (розділ 7); onInit: довільна логіка на старті;
 --    hair: null-костюм зачіски (з content/costumes2.xml).
 --    hideCostumes: предмети, чий костюм знімаємо, щоб він не закривав
 --          одяг зі скіна (сам предмет при цьому працює).
@@ -103,6 +105,7 @@ local HAIR = {
     ELSA_T     = costume("gfx/characters/character_elsa_hair_tainted.anm2"),
     TIANA      = costume("gfx/characters/character_tiana_hair.anm2"),
     TIANA_T    = costume("gfx/characters/character_tiana_hair_tainted.anm2"),
+    VANELLOPE  = costume("gfx/characters/character_vanellope_hair.anm2"),
 }
 
 local CHARACTERS = {}
@@ -160,6 +163,14 @@ define(P.BELLE, {
 })
 define(P.BELLE_T, {
     -- TODO: артефакт-дзеркало (кастомний предмет)
+})
+
+-- Венелопа
+define(P.VANELLOPE, {
+    hair = HAIR.VANELLOPE,
+    damageAdd = 0.19, -- 3.69 замість базових 3.5
+    luck = 0.67,
+    electricTears = true,
 })
 
 ------------------------------------------------------------
@@ -221,7 +232,79 @@ mod:AddCallback(ModCallbacks.MC_EVALUATE_CACHE, function(_, player, flag)
     if not cfg then return end
     if flag == CacheFlag.CACHE_LUCK and cfg.luck then
         player.Luck = player.Luck + cfg.luck
-    elseif flag == CacheFlag.CACHE_DAMAGE and cfg.damageMult then
-        player.Damage = player.Damage * cfg.damageMult
+    elseif flag == CacheFlag.CACHE_DAMAGE then
+        if cfg.damageAdd then player.Damage = player.Damage + cfg.damageAdd end
+        if cfg.damageMult then player.Damage = player.Damage * cfg.damageMult end
+    end
+end)
+
+------------------------------------------------------------
+-- 7. Електричні сльози (Венелопа)
+--    Кожна сльоза з шансом 20% (+5% за кожне очко вдачі, максимум 50%)
+--    стає "суперзарядженою": при влучанні б'є ціль на 1.5x урону
+--    і вдаряє струмом усіх ворогів у радіусі 160 на 0.8x урону.
+------------------------------------------------------------
+local ELECTRIC = {
+    radius       = 160,
+    baseChance   = 0.20,
+    luckChance   = 0.05,
+    maxChance    = 0.50,
+    hitMult      = 1.5,
+    chainMult    = 0.8,
+    colorNormal  = Color(0.3, 0.9, 0.7, 1, 0.1, 0.4, 0.3),
+    colorSuper   = Color(0.8, 1.0, 1.0, 1, 0.5, 0.8, 1.0),
+    colorShock   = Color(0.5, 1.2, 1.5, 1, 0.4, 0.8, 1.0),
+    -- на випадок, якщо якоїсь константи нема в цій версії гри
+    damageFlag   = DamageFlag.DAMAGE_ELECTRIC or 0,
+    ignoreArmor  = DamageFlag.DAMAGE_IGNORE_ARMOR or 0,
+    sound        = SoundEffect.SOUND_STATIC or SoundEffect.SOUND_REDLIGHTNING_ZAP,
+}
+local sfx = SFXManager()
+
+local function electricOwner(tear)
+    local player = tear.SpawnerEntity and tear.SpawnerEntity:ToPlayer()
+    if not player then return nil end
+    local cfg = CHARACTERS[player:GetPlayerType()]
+    if cfg and cfg.electricTears then return player end
+    return nil
+end
+
+mod:AddCallback(ModCallbacks.MC_POST_FIRE_TEAR, function(_, tear)
+    local player = electricOwner(tear)
+    if not player then return end
+    local chance = math.min(ELECTRIC.maxChance,
+        ELECTRIC.baseChance + math.max(0, player.Luck) * ELECTRIC.luckChance)
+    local data = tear:GetData()
+    if tear:GetDropRNG():RandomFloat() < chance then
+        tear.Color = ELECTRIC.colorSuper
+        tear.Scale = tear.Scale * 1.3
+        data.PrincessSuperCharged = true
+    else
+        tear.Color = ELECTRIC.colorNormal
+        data.PrincessSuperCharged = false
+    end
+end)
+
+mod:AddCallback(ModCallbacks.MC_PRE_TEAR_COLLISION, function(_, tear, collider)
+    local npc = collider:ToNPC()
+    if not npc or not npc:IsVulnerableEnemy() then return end
+    local data = tear:GetData()
+    if not data.PrincessSuperCharged then return end
+    local player = electricOwner(tear)
+    if not player then return end
+    data.PrincessSuperCharged = false -- пробивні сльози розряджаються один раз
+
+    local ref = EntityRef(tear)
+    npc:SetColor(ELECTRIC.colorShock, 10, 3, true, true)
+    npc:TakeDamage(player.Damage * ELECTRIC.hitMult,
+        ELECTRIC.damageFlag | ELECTRIC.ignoreArmor, ref, 0)
+    if ELECTRIC.sound then sfx:Play(ELECTRIC.sound, 1, 0, false, 1.2) end
+
+    local hitHash = GetPtrHash(npc)
+    for _, enemy in ipairs(Isaac.FindInRadius(npc.Position, ELECTRIC.radius, EntityPartition.ENEMY)) do
+        if enemy:Exists() and GetPtrHash(enemy) ~= hitHash and enemy:IsVulnerableEnemy() then
+            enemy:SetColor(ELECTRIC.colorShock, 10, 3, true, true)
+            enemy:TakeDamage(player.Damage * ELECTRIC.chainMult, ELECTRIC.damageFlag, ref, 0)
+        end
     end
 end)

@@ -58,4 +58,9 @@
     <player name="Belle" skin="character_belle_tainted.png" bSkinParent="Belle"
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
+
+    <!-- Венелопа (поки без порченої версії: немає арту) -->
+    <player name="Vanellope" skin="character_vanellope.png"
+            portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
+            costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 </players>
