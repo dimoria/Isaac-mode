@@ -105,6 +105,7 @@ local HAIR = {
     ELSA_T     = costume("gfx/characters/character_elsa_hair_tainted.anm2"),
     TIANA      = costume("gfx/characters/character_tiana_hair.anm2"),
     TIANA_T    = costume("gfx/characters/character_tiana_hair_tainted.anm2"),
+    BELLE      = costume("gfx/characters/character_belle_hair.anm2"),
     VANELLOPE  = costume("gfx/characters/character_vanellope_hair.anm2"),
 }
 
@@ -159,9 +160,11 @@ define(P.ELSA_T, {
 
 -- Бель
 define(P.BELLE, {
+    hair = HAIR.BELLE,
     onInit = giveRandomBook,
 })
 define(P.BELLE_T, {
+    hair = HAIR.BELLE, -- окремої порченої зачіски поки нема
     -- TODO: артефакт-дзеркало (кастомний предмет)
 })
 
