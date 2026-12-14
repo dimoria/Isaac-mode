@@ -16,7 +16,7 @@
   content/gfx/charactermenu.anm2 і content/gfx/characterportraits.anm2.
   ЗАГЛУШКИ скінів названі *.placeholder.png (сірі копії). Коли додаєте справжній арт:
   збережіть його без ".placeholder" і оновіть skin="" нижче. Зараз заглушки в:
-    character_mulan(_tainted)
+    character_mulan(_tainted), character_vanellope_tainted
 -->
 <players root="gfx/characters/costumes/" portraitroot="gfx/ui/boss/" bigportraitroot="gfx/ui/stage/" nameimageroot="gfx/ui/boss/">
     <!-- Білосніжка -->
@@ -56,6 +56,14 @@
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
     <player name="Belle" skin="character_belle_tainted.png" bSkinParent="Belle"
+            portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
+            costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
+
+    <!-- Венелопа -->
+    <player name="Vanellope" skin="character_vanellope.png"
+            portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
+            costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
+    <player name="Vanellope" skin="character_vanellope_tainted.placeholder.png" bSkinParent="Vanellope"
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 </players>
