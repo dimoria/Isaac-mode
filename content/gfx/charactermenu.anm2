@@ -1,201 +1,934 @@
 <AnimatedActor>
-  <Info CreatedBy="Princesses mod" CreatedOn="06/12/2026 23:46:22" Version="1" Fps="30"/>
-  <Content>
-    <Spritesheets><Spritesheet Path="charactermenu.png" Id="0"/></Spritesheets>
-    <Layers>
-      <Layer Name="Background" Id="0" SpritesheetId="0"/>
-      <Layer Name="Left Arrow" Id="1" SpritesheetId="0"/>
-      <Layer Name="Right Arrow" Id="2" SpritesheetId="0"/>
-      <Layer Name="Name" Id="3" SpritesheetId="0"/>
-      <Layer Name="Life Icon" Id="4" SpritesheetId="0"/>
-      <Layer Name="Speed Icon" Id="5" SpritesheetId="0"/>
-      <Layer Name="Power Icon" Id="6" SpritesheetId="0"/>
-      <Layer Name="Item Icon" Id="7" SpritesheetId="0"/>
-      <Layer Name="Item Name" Id="8" SpritesheetId="0"/>
-      <Layer Name="Life Stat" Id="9" SpritesheetId="0"/>
-      <Layer Name="Speed Stat" Id="10" SpritesheetId="0"/>
-      <Layer Name="Power Stat" Id="11" SpritesheetId="0"/>
-      <Layer Name="Item Icon 2" Id="12" SpritesheetId="0"/>
-      <Layer Name="Item Name 2" Id="13" SpritesheetId="0"/>
-      <Layer Name="Item Icon 3" Id="14" SpritesheetId="0"/>
-      <Layer Name="Item Name 3" Id="15" SpritesheetId="0"/>
-      <Layer Name="Unlocked By" Id="16" SpritesheetId="0"/>
-      <Layer Name="Blood" Id="17" SpritesheetId="0"/>
-      <Layer Name="Blood2" Id="18" SpritesheetId="0"/>
-      <Layer Name="Overlay" Id="19" SpritesheetId="0"/>
-      <Layer Name="Blood3" Id="20" SpritesheetId="0"/>
-    </Layers>
-    <Nulls/>
-    <Events/>
-  </Content>
-  <Animations DefaultAnimation="Snow White">
-    <Animation Name="Snow White" FrameNum="1" Loop="false">
-      <RootAnimation><Frame XPosition="0" YPosition="0" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></RootAnimation>
-      <LayerAnimations>
-        <LayerAnimation LayerId="0" Visible="true"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="1" Visible="true"><Frame XPosition="157" YPosition="140" XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="2" Visible="true"><Frame XPosition="291" YPosition="140" XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="3" Visible="true"><Frame XPosition="219" YPosition="148" XPivot="32" YPivot="16" XCrop="0" YCrop="288" Width="96" Height="32" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="4" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="5" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="6" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="7" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="8" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="9" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="10" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="11" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="12" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="13" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="14" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="15" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="16" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="17" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="18" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="19" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="20" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-      </LayerAnimations>
-      <NullAnimations/>
-      <Triggers/>
-    </Animation>
-    <Animation Name="Mulan" FrameNum="1" Loop="false">
-      <RootAnimation><Frame XPosition="0" YPosition="0" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></RootAnimation>
-      <LayerAnimations>
-        <LayerAnimation LayerId="0" Visible="true"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="1" Visible="true"><Frame XPosition="157" YPosition="140" XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="2" Visible="true"><Frame XPosition="291" YPosition="140" XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="3" Visible="true"><Frame XPosition="219" YPosition="148" XPivot="32" YPivot="16" XCrop="96" YCrop="288" Width="96" Height="32" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="4" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="5" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="6" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="7" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="8" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="9" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="10" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="11" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="12" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="13" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="14" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="15" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="16" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="17" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="18" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="19" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="20" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-      </LayerAnimations>
-      <NullAnimations/>
-      <Triggers/>
-    </Animation>
-    <Animation Name="Tiana" FrameNum="1" Loop="false">
-      <RootAnimation><Frame XPosition="0" YPosition="0" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></RootAnimation>
-      <LayerAnimations>
-        <LayerAnimation LayerId="0" Visible="true"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="1" Visible="true"><Frame XPosition="157" YPosition="140" XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="2" Visible="true"><Frame XPosition="291" YPosition="140" XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="3" Visible="true"><Frame XPosition="219" YPosition="148" XPivot="32" YPivot="16" XCrop="192" YCrop="288" Width="96" Height="32" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="4" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="5" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="6" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="7" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="8" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="9" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="10" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="11" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="12" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="13" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="14" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="15" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="16" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="17" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="18" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="19" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="20" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-      </LayerAnimations>
-      <NullAnimations/>
-      <Triggers/>
-    </Animation>
-    <Animation Name="Elsa" FrameNum="1" Loop="false">
-      <RootAnimation><Frame XPosition="0" YPosition="0" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></RootAnimation>
-      <LayerAnimations>
-        <LayerAnimation LayerId="0" Visible="true"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="1" Visible="true"><Frame XPosition="157" YPosition="140" XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="2" Visible="true"><Frame XPosition="291" YPosition="140" XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="3" Visible="true"><Frame XPosition="219" YPosition="148" XPivot="32" YPivot="16" XCrop="288" YCrop="288" Width="96" Height="32" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="4" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="5" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="6" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="7" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="8" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="9" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="10" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="11" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="12" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="13" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="14" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="15" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="16" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="17" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="18" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="19" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="20" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-      </LayerAnimations>
-      <NullAnimations/>
-      <Triggers/>
-    </Animation>
-    <Animation Name="Belle" FrameNum="1" Loop="false">
-      <RootAnimation><Frame XPosition="0" YPosition="0" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></RootAnimation>
-      <LayerAnimations>
-        <LayerAnimation LayerId="0" Visible="true"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="1" Visible="true"><Frame XPosition="157" YPosition="140" XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="2" Visible="true"><Frame XPosition="291" YPosition="140" XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="3" Visible="true"><Frame XPosition="219" YPosition="148" XPivot="32" YPivot="16" XCrop="384" YCrop="288" Width="96" Height="32" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="4" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="5" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="6" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="7" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="8" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="9" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="10" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="11" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="12" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="13" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="14" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="15" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="16" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="17" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="18" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="19" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="20" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-      </LayerAnimations>
-      <NullAnimations/>
-      <Triggers/>
-    </Animation>
-    <Animation Name="Vanellope" FrameNum="1" Loop="false">
-      <RootAnimation><Frame XPosition="0" YPosition="0" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></RootAnimation>
-      <LayerAnimations>
-        <LayerAnimation LayerId="0" Visible="true"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="1" Visible="true"><Frame XPosition="157" YPosition="140" XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="2" Visible="true"><Frame XPosition="291" YPosition="140" XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="3" Visible="true"><Frame XPosition="219" YPosition="148" XPivot="32" YPivot="16" XCrop="0" YCrop="368" Width="96" Height="32" XScale="100" YScale="100" Delay="1" Visible="true" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="4" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="5" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="6" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="7" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="8" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="9" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="10" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="11" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="12" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="13" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="14" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="15" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="16" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="17" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="18" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="19" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-        <LayerAnimation LayerId="20" Visible="false"><Frame XPosition="0" YPosition="0" XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XScale="100" YScale="100" Delay="1" Visible="false" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/></LayerAnimation>
-      </LayerAnimations>
-      <NullAnimations/>
-      <Triggers/>
-    </Animation>
-  </Animations>
+    <Info CreatedBy="Princesses mod" CreatedOn="06/12/2026 23:46:22" Fps="30" Version="1"/>
+    <Content>
+        <Spritesheets>
+            <Spritesheet Id="0" Path="charactermenu.png"/>
+        </Spritesheets>
+        <Layers>
+            <Layer Id="0" Name="Background" SpritesheetId="0"/>
+            <Layer Id="1" Name="Left Arrow" SpritesheetId="0"/>
+            <Layer Id="2" Name="Right Arrow" SpritesheetId="0"/>
+            <Layer Id="3" Name="Name" SpritesheetId="0"/>
+            <Layer Id="4" Name="Life Icon" SpritesheetId="0"/>
+            <Layer Id="5" Name="Speed Icon" SpritesheetId="0"/>
+            <Layer Id="6" Name="Power Icon" SpritesheetId="0"/>
+            <Layer Id="7" Name="Item Icon" SpritesheetId="0"/>
+            <Layer Id="8" Name="Item Name" SpritesheetId="0"/>
+            <Layer Id="9" Name="Life Stat" SpritesheetId="0"/>
+            <Layer Id="10" Name="Speed Stat" SpritesheetId="0"/>
+            <Layer Id="11" Name="Power Stat" SpritesheetId="0"/>
+            <Layer Id="12" Name="Item Icon 2" SpritesheetId="0"/>
+            <Layer Id="13" Name="Item Name 2" SpritesheetId="0"/>
+            <Layer Id="14" Name="Item Icon 3" SpritesheetId="0"/>
+            <Layer Id="15" Name="Item Name 3" SpritesheetId="0"/>
+            <Layer Id="16" Name="Unlocked By" SpritesheetId="0"/>
+            <Layer Id="17" Name="Blood" SpritesheetId="0"/>
+            <Layer Id="18" Name="Blood2" SpritesheetId="0"/>
+            <Layer Id="19" Name="Overlay" SpritesheetId="0"/>
+            <Layer Id="20" Name="Blood3" SpritesheetId="0"/>
+        </Layers>
+        <Nulls/>
+        <Events/>
+    </Content>
+    <Animations DefaultAnimation="Snow White">
+        <Animation Name="Snow White" FrameNum="1" Loop="false">
+            <RootAnimation>
+                <Frame XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+            </RootAnimation>
+            <LayerAnimations>
+                <LayerAnimation LayerId="0" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="1" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XPosition="157" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="2" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XPosition="291" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="3" Visible="true">
+                    <Frame XPivot="32" YPivot="16" XCrop="0" YCrop="290" Width="96" Height="23" XPosition="219" YPosition="151" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="4" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="5" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="6" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="7" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="8" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="9" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="10" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="11" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="12" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="13" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="14" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="15" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="16" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="17" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="18" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="19" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="20" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+            </LayerAnimations>
+            <NullAnimations/>
+            <Triggers/>
+        </Animation>
+        <Animation Name="Mulan" FrameNum="1" Loop="false">
+            <RootAnimation>
+                <Frame XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+            </RootAnimation>
+            <LayerAnimations>
+                <LayerAnimation LayerId="0" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="1" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XPosition="157" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="2" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XPosition="291" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="3" Visible="true">
+                    <Frame XPivot="32" YPivot="16" XCrop="96" YCrop="290" Width="96" Height="23" XPosition="219" YPosition="151" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="4" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="5" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="6" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="7" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="8" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="9" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="10" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="11" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="12" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="13" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="14" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="15" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="16" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="17" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="18" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="19" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="20" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+            </LayerAnimations>
+            <NullAnimations/>
+            <Triggers/>
+        </Animation>
+        <Animation Name="Tiana" FrameNum="1" Loop="false">
+            <RootAnimation>
+                <Frame XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+            </RootAnimation>
+            <LayerAnimations>
+                <LayerAnimation LayerId="0" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="1" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XPosition="157" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="2" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XPosition="291" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="3" Visible="true">
+                    <Frame XPivot="32" YPivot="16" XCrop="192" YCrop="290" Width="96" Height="23" XPosition="219" YPosition="151" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="4" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="5" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="6" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="7" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="8" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="9" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="10" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="11" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="12" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="13" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="14" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="15" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="16" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="17" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="18" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="19" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="20" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+            </LayerAnimations>
+            <NullAnimations/>
+            <Triggers/>
+        </Animation>
+        <Animation Name="Elsa" FrameNum="1" Loop="false">
+            <RootAnimation>
+                <Frame XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+            </RootAnimation>
+            <LayerAnimations>
+                <LayerAnimation LayerId="0" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="1" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XPosition="157" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="2" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XPosition="291" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="3" Visible="true">
+                    <Frame XPivot="32" YPivot="16" XCrop="288" YCrop="290" Width="96" Height="23" XPosition="219" YPosition="151" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="4" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="5" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="6" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="7" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="8" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="9" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="10" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="11" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="12" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="13" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="14" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="15" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="16" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="17" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="18" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="19" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="20" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+            </LayerAnimations>
+            <NullAnimations/>
+            <Triggers/>
+        </Animation>
+        <Animation Name="Belle" FrameNum="1" Loop="false">
+            <RootAnimation>
+                <Frame XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+            </RootAnimation>
+            <LayerAnimations>
+                <LayerAnimation LayerId="0" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="1" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XPosition="157" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="2" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XPosition="291" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="3" Visible="true">
+                    <Frame XPivot="32" YPivot="16" XCrop="384" YCrop="290" Width="96" Height="23" XPosition="219" YPosition="151" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="4" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="5" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="6" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="7" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="8" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="9" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="10" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="11" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="12" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="13" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="14" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="15" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="16" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="17" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="18" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="19" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="20" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+            </LayerAnimations>
+            <NullAnimations/>
+            <Triggers/>
+        </Animation>
+        <Animation Name="Vanellope" FrameNum="1" Loop="false">
+            <RootAnimation>
+                <Frame XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+            </RootAnimation>
+            <LayerAnimations>
+                <LayerAnimation LayerId="0" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="1" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XPosition="157" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="2" Visible="true">
+                    <Frame XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XPosition="291" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="3" Visible="true">
+                    <Frame XPivot="32" YPivot="16" XCrop="0" YCrop="370" Width="96" Height="23" XPosition="219" YPosition="151" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="4" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="5" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="6" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="7" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="8" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="9" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="10" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="11" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="12" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="13" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="14" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="15" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="16" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="17" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="18" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="19" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+                <LayerAnimation LayerId="20" Visible="false">
+                    <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+            </LayerAnimations>
+            <NullAnimations/>
+            <Triggers/>
+        </Animation>
+    </Animations>
+    <SourceDocument>
+        <Info CreatedBy="Princesses mod" CreatedOn="06/12/2026 23:46:22" Fps="30" Version="1"/>
+        <Content>
+            <Spritesheets>
+                <Spritesheet Id="0" Path="charactermenu.png"/>
+            </Spritesheets>
+            <Layers>
+                <Layer Id="0" Name="Background" SpritesheetId="0"/>
+                <Layer Id="1" Name="Left Arrow" SpritesheetId="0"/>
+                <Layer Id="2" Name="Right Arrow" SpritesheetId="0"/>
+                <Layer Id="3" Name="Name" SpritesheetId="0"/>
+                <Layer Id="4" Name="Life Icon" SpritesheetId="0"/>
+                <Layer Id="5" Name="Speed Icon" SpritesheetId="0"/>
+                <Layer Id="6" Name="Power Icon" SpritesheetId="0"/>
+                <Layer Id="7" Name="Item Icon" SpritesheetId="0"/>
+                <Layer Id="8" Name="Item Name" SpritesheetId="0"/>
+                <Layer Id="9" Name="Life Stat" SpritesheetId="0"/>
+                <Layer Id="10" Name="Speed Stat" SpritesheetId="0"/>
+                <Layer Id="11" Name="Power Stat" SpritesheetId="0"/>
+                <Layer Id="12" Name="Item Icon 2" SpritesheetId="0"/>
+                <Layer Id="13" Name="Item Name 2" SpritesheetId="0"/>
+                <Layer Id="14" Name="Item Icon 3" SpritesheetId="0"/>
+                <Layer Id="15" Name="Item Name 3" SpritesheetId="0"/>
+                <Layer Id="16" Name="Unlocked By" SpritesheetId="0"/>
+                <Layer Id="17" Name="Blood" SpritesheetId="0"/>
+                <Layer Id="18" Name="Blood2" SpritesheetId="0"/>
+                <Layer Id="19" Name="Overlay" SpritesheetId="0"/>
+                <Layer Id="20" Name="Blood3" SpritesheetId="0"/>
+            </Layers>
+            <Nulls/>
+            <Events/>
+        </Content>
+        <Animations DefaultAnimation="Snow White">
+            <Animation Name="Snow White" FrameNum="1" Loop="false">
+                <RootAnimation>
+                    <Frame XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </RootAnimation>
+                <LayerAnimations>
+                    <LayerAnimation LayerId="0" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="1" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XPosition="157" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="2" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XPosition="291" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="3" Visible="true">
+                        <Frame XPivot="32" YPivot="16" XCrop="0" YCrop="290" Width="96" Height="23" XPosition="219" YPosition="151" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="4" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="5" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="6" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="7" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="8" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="9" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="10" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="11" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="12" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="13" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="14" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="15" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="16" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="17" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="18" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="19" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="20" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                </LayerAnimations>
+                <NullAnimations/>
+                <Triggers/>
+            </Animation>
+            <Animation Name="Mulan" FrameNum="1" Loop="false">
+                <RootAnimation>
+                    <Frame XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </RootAnimation>
+                <LayerAnimations>
+                    <LayerAnimation LayerId="0" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="1" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XPosition="157" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="2" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XPosition="291" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="3" Visible="true">
+                        <Frame XPivot="32" YPivot="16" XCrop="96" YCrop="290" Width="96" Height="23" XPosition="219" YPosition="151" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="4" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="5" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="6" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="7" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="8" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="9" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="10" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="11" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="12" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="13" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="14" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="15" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="16" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="17" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="18" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="19" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="20" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                </LayerAnimations>
+                <NullAnimations/>
+                <Triggers/>
+            </Animation>
+            <Animation Name="Tiana" FrameNum="1" Loop="false">
+                <RootAnimation>
+                    <Frame XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </RootAnimation>
+                <LayerAnimations>
+                    <LayerAnimation LayerId="0" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="1" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XPosition="157" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="2" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XPosition="291" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="3" Visible="true">
+                        <Frame XPivot="32" YPivot="16" XCrop="192" YCrop="290" Width="96" Height="23" XPosition="219" YPosition="151" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="4" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="5" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="6" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="7" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="8" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="9" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="10" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="11" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="12" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="13" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="14" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="15" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="16" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="17" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="18" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="19" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="20" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                </LayerAnimations>
+                <NullAnimations/>
+                <Triggers/>
+            </Animation>
+            <Animation Name="Elsa" FrameNum="1" Loop="false">
+                <RootAnimation>
+                    <Frame XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </RootAnimation>
+                <LayerAnimations>
+                    <LayerAnimation LayerId="0" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="1" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XPosition="157" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="2" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XPosition="291" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="3" Visible="true">
+                        <Frame XPivot="32" YPivot="16" XCrop="288" YCrop="290" Width="96" Height="23" XPosition="219" YPosition="151" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="4" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="5" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="6" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="7" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="8" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="9" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="10" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="11" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="12" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="13" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="14" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="15" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="16" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="17" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="18" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="19" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="20" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                </LayerAnimations>
+                <NullAnimations/>
+                <Triggers/>
+            </Animation>
+            <Animation Name="Belle" FrameNum="1" Loop="false">
+                <RootAnimation>
+                    <Frame XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </RootAnimation>
+                <LayerAnimations>
+                    <LayerAnimation LayerId="0" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="1" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XPosition="157" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="2" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XPosition="291" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="3" Visible="true">
+                        <Frame XPivot="32" YPivot="16" XCrop="384" YCrop="290" Width="96" Height="23" XPosition="219" YPosition="151" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="4" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="5" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="6" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="7" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="8" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="9" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="10" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="11" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="12" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="13" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="14" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="15" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="16" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="17" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="18" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="19" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="20" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                </LayerAnimations>
+                <NullAnimations/>
+                <Triggers/>
+            </Animation>
+            <Animation Name="Vanellope" FrameNum="1" Loop="false">
+                <RootAnimation>
+                    <Frame XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </RootAnimation>
+                <LayerAnimations>
+                    <LayerAnimation LayerId="0" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="480" Height="270" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="1" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="272" Width="32" Height="16" XPosition="157" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="2" Visible="true">
+                        <Frame XPivot="0" YPivot="0" XCrop="32" YCrop="272" Width="32" Height="16" XPosition="291" YPosition="140" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="3" Visible="true">
+                        <Frame XPivot="32" YPivot="16" XCrop="0" YCrop="370" Width="96" Height="23" XPosition="219" YPosition="151" Delay="1" Visible="true" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="4" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="5" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="6" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="7" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="8" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="9" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="10" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="11" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="12" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="13" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="14" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="15" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="16" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="17" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="18" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="19" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                    <LayerAnimation LayerId="20" Visible="false">
+                        <Frame XPivot="0" YPivot="0" XCrop="0" YCrop="0" Width="1" Height="1" XPosition="0" YPosition="0" Delay="1" Visible="false" XScale="100" YScale="100" ShearX="0" ShearY="0" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    </LayerAnimation>
+                </LayerAnimations>
+                <NullAnimations/>
+                <Triggers/>
+            </Animation>
+        </Animations>
+    </SourceDocument>
 </AnimatedActor>

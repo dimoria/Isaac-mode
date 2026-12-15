@@ -13,7 +13,10 @@
   Нового перса додаємо сюди тільки тоді, коли його PNG скіна вже лежить
   у resources/gfx/characters/costumes/.
   Щоб перс з'явився в меню вибору, потрібна його анімація (з тим самим name) у
-  content/gfx/charactermenu.anm2 і content/gfx/characterportraits.anm2.
+  content/gfx/charactermenu.anm2 і content/gfx/characterportraits.anm2
+  (порчена: charactermenualt.anm2 і characterportraitsalt.anm2).
+  Ім'я на екрані смерті: content/gfx/death screen.anm2 (+ "death screen alt.anm2"
+  для порченої), спрайт deathnames.png поруч.
   ЗАГЛУШКИ скінів названі *.placeholder.png (сірі копії). Коли додаєте справжній арт:
   збережіть його без ".placeholder" і оновіть skin="" нижче.
 -->
