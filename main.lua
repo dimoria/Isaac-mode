@@ -22,6 +22,14 @@ local P = {
 }
 
 ------------------------------------------------------------
+-- 1b. Кастомні предмети (content/items.xml)
+------------------------------------------------------------
+local ITEM = {
+    POISON_APPLE = Isaac.GetItemIdByName("Poisoned Apple"),
+}
+if ITEM.POISON_APPLE == -1 then Isaac.DebugString("[Princesses] Not found: item Poisoned Apple") end
+
+------------------------------------------------------------
 -- 2. Допоміжні функції
 ------------------------------------------------------------
 -- Випадкова активна книга. Спершу пробуємо тег "book" з ItemConfig,
@@ -318,3 +326,20 @@ mod:AddCallback(ModCallbacks.MC_PRE_TEAR_COLLISION, function(_, tear, collider)
         end
     end
 end)
+
+------------------------------------------------------------
+-- 8. Отруйне яблуко (артефакт, його можна знайти в грі): усі сльози отруйні
+------------------------------------------------------------
+if ITEM.POISON_APPLE ~= -1 then
+    local APPLE_COLOR = Color(0.5, 1.0, 0.4, 1, 0.1, 0.3, 0.0)
+    mod:AddCallback(ModCallbacks.MC_POST_FIRE_TEAR, function(_, tear)
+        local player = tear.SpawnerEntity and tear.SpawnerEntity:ToPlayer()
+        if not player or not player:HasCollectible(ITEM.POISON_APPLE) then return end
+        if tear.AddTearFlags then
+            tear:AddTearFlags(TearFlags.TEAR_POISON)
+        else
+            tear.TearFlags = tear.TearFlags | TearFlags.TEAR_POISON
+        end
+        tear.Color = APPLE_COLOR
+    end)
+end
