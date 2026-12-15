@@ -103,6 +103,8 @@ local HAIR = {
     SNOW_WHITE = costume("gfx/characters/character_snow_white_hair.anm2"),
     ELSA       = costume("gfx/characters/character_elsa_hair.anm2"),
     ELSA_T     = costume("gfx/characters/character_elsa_hair_tainted.anm2"),
+    MULAN      = costume("gfx/characters/character_mulan_hair.anm2"),
+    MULAN_T    = costume("gfx/characters/character_mulan_hair_tainted.anm2"),
     TIANA      = costume("gfx/characters/character_tiana_hair.anm2"),
     TIANA_T    = costume("gfx/characters/character_tiana_hair_tainted.anm2"),
     BELLE      = costume("gfx/characters/character_belle_hair.anm2"),
@@ -126,9 +128,11 @@ define(P.SNOW_WHITE_T, {
 
 -- Мулан
 define(P.MULAN, {
+    hair = HAIR.MULAN,
     items = { CollectibleType.COLLECTIBLE_SPIRIT_SWORD },
 })
 define(P.MULAN_T, {
+    hair = HAIR.MULAN_T,
     luck = -1,
     trinkets = { TrinketType.TRINKET_PURPLE_HEART }, -- більше чемпіонів = складніше
 })
@@ -176,7 +180,7 @@ define(P.VANELLOPE, {
     electricTears = true,
 })
 define(P.VANELLOPE_T, {
-    -- скін поки заглушка (*.placeholder.png), тож без зачіски
+    hair = HAIR.VANELLOPE,
     items = { CollectibleType.COLLECTIBLE_MISSING_NO },
 })
 
