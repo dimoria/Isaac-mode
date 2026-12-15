@@ -15,8 +15,7 @@
   Щоб перс з'явився в меню вибору, потрібна його анімація (з тим самим name) у
   content/gfx/charactermenu.anm2 і content/gfx/characterportraits.anm2.
   ЗАГЛУШКИ скінів названі *.placeholder.png (сірі копії). Коли додаєте справжній арт:
-  збережіть його без ".placeholder" і оновіть skin="" нижче. Зараз заглушки в:
-    character_vanellope_tainted
+  збережіть його без ".placeholder" і оновіть skin="" нижче.
 -->
 <players root="gfx/characters/costumes/" portraitroot="gfx/ui/boss/" bigportraitroot="gfx/ui/stage/" nameimageroot="gfx/ui/boss/">
     <!-- Білосніжка -->
@@ -63,7 +62,7 @@
     <player name="Vanellope" skin="character_vanellope.png"
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
-    <player name="Vanellope" skin="character_vanellope_tainted.placeholder.png" bSkinParent="Vanellope"
+    <player name="Vanellope" skin="character_vanellope.png" bSkinParent="Vanellope"
             portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="PlayerName_01_Isaac.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 </players>

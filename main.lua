@@ -180,7 +180,7 @@ define(P.VANELLOPE, {
     electricTears = true,
 })
 define(P.VANELLOPE_T, {
-    -- скін поки заглушка (*.placeholder.png), тож без зачіски
+    hair = HAIR.VANELLOPE,
     items = { CollectibleType.COLLECTIBLE_MISSING_NO },
 })
 
