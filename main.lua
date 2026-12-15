@@ -117,8 +117,7 @@ local function define(id, cfg) if id ~= -1 then CHARACTERS[id] = cfg end end
 -- Білосніжка
 define(P.SNOW_WHITE, {
     hair = HAIR.SNOW_WHITE,
-    -- TODO: заміни на свого фамільяра "лісові звірі"
-    items = { CollectibleType.COLLECTIBLE_BROTHER_BOBBY },
+    items = { CollectibleType.COLLECTIBLE_BUDDY_IN_A_BOX },
 })
 define(P.SNOW_WHITE_T, {
     hair = HAIR.SNOW_WHITE,
@@ -169,7 +168,7 @@ define(P.BELLE, {
 })
 define(P.BELLE_T, {
     hair = HAIR.BELLE, -- окремої порченої зачіски поки нема
-    -- TODO: артефакт-дзеркало (кастомний предмет)
+    items = { CollectibleType.COLLECTIBLE_MY_REFLECTION },
 })
 
 -- Венелопа
