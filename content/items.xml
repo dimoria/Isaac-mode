@@ -1,0 +1,4 @@
+<items gfxroot="gfx/items/collectibles/" version="1">
+<!--  Отруйне яблуко: усі сльози отруйні (логіка в main.lua)  -->
+<passive name="Poisoned Apple" description="One bite is enough" gfx="poisoned_apple.png" quality="2"/>
+</items>
