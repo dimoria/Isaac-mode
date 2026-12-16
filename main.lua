@@ -26,7 +26,11 @@ local P = {
 ------------------------------------------------------------
 local ITEM = {
     POISON_APPLE = Isaac.GetItemIdByName("Poisoned Apple"),
+    OLAF         = Isaac.GetItemIdByName("Olaf"),
+    MUSHU        = Isaac.GetItemIdByName("Mushu"),
 }
+if ITEM.OLAF  == -1 then Isaac.DebugString("[Princesses] Not found: item Olaf") end
+if ITEM.MUSHU == -1 then Isaac.DebugString("[Princesses] Not found: item Mushu") end
 if ITEM.POISON_APPLE == -1 then Isaac.DebugString("[Princesses] Not found: item Poisoned Apple") end
 
 ------------------------------------------------------------
@@ -344,16 +348,109 @@ if ITEM.POISON_APPLE ~= -1 then
     end)
 end
 
--- Іконка яблука на постаменті 
-if ITEM.POISON_APPLE ~= -1 then
-    mod:AddCallback(ModCallbacks.MC_POST_PICKUP_UPDATE, function(_, pickup)
-        if pickup.SubType ~= ITEM.POISON_APPLE then return end
-        local data = pickup:GetData()
-        if data.appleSprite then return end
-        local sprite = pickup:GetSprite()
-        sprite:ReplaceSpritesheet(1, "gfx/items/collectibles/poisoned_apple.png")
-        sprite:LoadGraphics()
-        data.appleSprite = true
-    end, PickupVariant.PICKUP_COLLECTIBLE)
+-- Іконки на постаменті (items.xml сам їх не підставляє в цій збірці гри)
+local ICONS = {}
+if ITEM.POISON_APPLE ~= -1 then ICONS[ITEM.POISON_APPLE] = "gfx/items/collectibles/poisoned_apple.png" end
+if ITEM.OLAF  ~= -1 then ICONS[ITEM.OLAF]  = "gfx/items/collectibles/olaf.png" end
+if ITEM.MUSHU ~= -1 then ICONS[ITEM.MUSHU] = "gfx/items/collectibles/mushu.png" end
+
+mod:AddCallback(ModCallbacks.MC_POST_PICKUP_UPDATE, function(_, pickup)
+    local icon = ICONS[pickup.SubType]
+    if not icon then return end
+    local data = pickup:GetData()
+    if data.iconSet then return end
+    local sprite = pickup:GetSprite()
+    sprite:ReplaceSpritesheet(1, icon)
+    sprite:LoadGraphics()
+    data.iconSet = true
+end, PickupVariant.PICKUP_COLLECTIBLE)
+
+
+------------------------------------------------------------
+-- 9. Фамільяри: Олаф (льодяні сльози) і Му Шу (вогняні сльози)
+--    anm2: resources/gfx/characters/olaf.anm2, mushu.anm2
+--    спрайти: resources/gfx/characters/familiar/olaf.png, mushu.png
+------------------------------------------------------------
+local FAM = {
+    OLAF  = Isaac.GetEntityVariantByName("Olaf Familiar"),
+    MUSHU = Isaac.GetEntityVariantByName("Mushu Familiar"),
+}
+if FAM.OLAF  == -1 then Isaac.DebugString("[Princesses] Not found: familiar Olaf Familiar") end
+if FAM.MUSHU == -1 then Isaac.DebugString("[Princesses] Not found: familiar Mushu Familiar") end
+
+local FAMILIAR_FIRE_DELAY = 12 -- кадрів між пострілами
+
+local FAMILIARS = {
+    { item = ITEM.OLAF,  variant = FAM.OLAF,  flag = "TEAR_ICE",
+      color = Color(0.7, 0.9, 1.0, 1, 0, 0.1, 0.3) },
+    { item = ITEM.MUSHU, variant = FAM.MUSHU, flag = "TEAR_BURN",
+      color = Color(1.0, 0.5, 0.2, 1, 0.3, 0, 0) },
+}
+
+-- Кількість фамільярів від предметів
+mod:AddCallback(ModCallbacks.MC_EVALUATE_CACHE, function(_, player, flag)
+    if flag ~= CacheFlag.CACHE_FAMILIARS then return end
+    local cfg = Isaac.GetItemConfig()
+    for _, def in ipairs(FAMILIARS) do
+        if def.item ~= -1 and def.variant ~= -1 then
+            local n = player:GetCollectibleNum(def.item)
+                    + player:GetEffects():GetCollectibleEffectNum(def.item)
+            player:CheckFamiliar(def.variant, n, player:GetCollectibleRNG(def.item),
+                cfg:GetCollectible(def.item))
+        end
+    end
+end)
+
+-- Анімації з anm2: Float / FloatShoot + Down / Up / Side.
+-- Side намальований у один бік, другий дзеркалимо через FlipX.
+local SIDE_FACES_RIGHT = true -- якщо в спрайті Side дивиться вліво, постав false
+
+local function updateFamiliarAnim(fam, aim)
+    local data = fam:GetData()
+    local sprite = fam:GetSprite()
+
+    local look = aim
+    if aim:Length() <= 0.1 then look = fam.Velocity end -- не стріляємо: дивимось, куди йдемо
+    if look:Length() > 0.5 then
+        if math.abs(look.X) > math.abs(look.Y) then
+            data.dir = "Side"
+            data.left = look.X < 0
+        else
+            data.dir = look.Y < 0 and "Up" or "Down"
+        end
+    end
+
+    local dir = data.dir or "Down"
+    local name = (aim:Length() > 0.1 and "FloatShoot" or "Float") .. dir
+    sprite.FlipX = (dir == "Side") and (data.left == SIDE_FACES_RIGHT) or false
+    if sprite:GetAnimation() ~= name then sprite:Play(name, false) end
 end
 
+for _, def in ipairs(FAMILIARS) do
+    if def.item ~= -1 and def.variant ~= -1 then
+        mod:AddCallback(ModCallbacks.MC_FAMILIAR_INIT, function(_, fam)
+            fam:AddToFollowers()
+        end, def.variant)
+
+        mod:AddCallback(ModCallbacks.MC_FAMILIAR_UPDATE, function(_, fam)
+            fam:FollowParent()
+
+            local aim = fam.Player:GetShootingInput()
+            updateFamiliarAnim(fam, aim)
+
+            if fam.FireCooldown > 0 then fam.FireCooldown = fam.FireCooldown - 1 end
+            if aim:Length() > 0.1 and fam.FireCooldown <= 0 then
+                local tear = fam:FireProjectile(aim:Normalized())
+                fam.FireCooldown = FAMILIAR_FIRE_DELAY
+                if tear then
+                    local f = TearFlags[def.flag]
+                    if f then
+                        if tear.AddTearFlags then tear:AddTearFlags(f)
+                        else tear.TearFlags = tear.TearFlags | f end
+                    end
+                    tear.Color = def.color
+                end
+            end
+        end, def.variant)
+    end
+end
