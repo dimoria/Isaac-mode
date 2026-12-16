@@ -1,5 +1,7 @@
 <ItemPools>
 <Pool Name="treasure">
 <Item Name="Poisoned Apple" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+<Item Name="Olaf" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
+<Item Name="Mushu" Weight="1" DecreaseBy="1" RemoveOn="0.1"/>
 </Pool>
 </ItemPools>
