@@ -6,9 +6,9 @@
   Порчена версія: у Lua шукається через Isaac.GetPlayerTypeByName(name, true).
 
   Кожному персу потрібен portrait / bigportrait / nameimage, інакше гра крашиться на запуску.
-  nameimage вже свої (resources/gfx/ui/boss/playername_*.png), portrait теж
-  (playerportrait_*.png, порчена: *_b.png; у Венелопи поки ванільний),
-  bigportrait поки що вказує на ванільні картинки Ісаака. Коли будуть свої PNG, кладіть їх
+  portrait = лежача принцеса, гра показує її І на екрані VS з босом, І на переході між поверхами.
+  Береться з resources/gfx/ui/stage/ (portraitroot), порчена: *_b.png. bigportrait дублює portrait
+  (так роблять робочі моди). nameimage: resources/gfx/ui/boss/playername_*.png. Венелопа поки з ванільним playerportrait_isaac.png. Коли будуть свої PNG, кладіть їх
   у resources/gfx/ui/boss/ і resources/gfx/ui/stage/ та оновлюйте назви тут.
   Порчена версія: bSkinParent="<ім'я звичайної версії>" (саме так, з великими S і P,
   інакше гра це ігнорує).
@@ -22,52 +22,52 @@
   ЗАГЛУШКИ скінів названі *.placeholder.png (сірі копії). Коли додаєте справжній арт:
   збережіть його без ".placeholder" і оновіть skin="" нижче.
 -->
-<players root="gfx/characters/costumes/" portraitroot="gfx/ui/boss/" bigportraitroot="gfx/ui/stage/" nameimageroot="gfx/ui/boss/">
+<players root="gfx/characters/costumes/" portraitroot="gfx/ui/stage/" bigportraitroot="gfx/ui/stage/" nameimageroot="gfx/ui/boss/">
     <!-- Білосніжка -->
     <player name="Snow White" skin="character_snow_white.png"
-            portrait="playerportrait_snow_white.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="playername_snow_white.png"
+            portrait="playerportrait_snow_white.png" bigportrait="playerportrait_snow_white.png" nameimage="playername_snow_white.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
     <player name="Snow White" skin="character_snow_white_tainted.png" bSkinParent="Snow White"
-            portrait="playerportrait_snow_white_b.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="playername_snow_white.png"
+            portrait="playerportrait_snow_white_b.png" bigportrait="playerportrait_snow_white_b.png" nameimage="playername_snow_white.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 
     <!-- Мулан -->
     <player name="Mulan" skin="character_mulan.png"
-            portrait="playerportrait_mulan.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="playername_mulan.png"
+            portrait="playerportrait_mulan.png" bigportrait="playerportrait_mulan.png" nameimage="playername_mulan.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
     <player name="Mulan" skin="character_mulan_tainted.png" bSkinParent="Mulan"
-            portrait="playerportrait_mulan_b.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="playername_mulan.png"
+            portrait="playerportrait_mulan_b.png" bigportrait="playerportrait_mulan_b.png" nameimage="playername_mulan.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 
     <!-- Тіана -->
     <player name="Tiana" skin="character_tiana.png"
-            portrait="playerportrait_tiana.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="playername_tiana.png"
+            portrait="playerportrait_tiana.png" bigportrait="playerportrait_tiana.png" nameimage="playername_tiana.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
     <player name="Tiana" skin="character_tiana_tainted.png" bSkinParent="Tiana"
-            portrait="playerportrait_tiana_b.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="playername_tiana.png"
+            portrait="playerportrait_tiana_b.png" bigportrait="playerportrait_tiana_b.png" nameimage="playername_tiana.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 
     <!-- Ельза -->
     <player name="Elsa" skin="character_elsa.png"
-            portrait="playerportrait_elsa.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="playername_elsa.png"
+            portrait="playerportrait_elsa.png" bigportrait="playerportrait_elsa.png" nameimage="playername_elsa.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
     <player name="Elsa" skin="character_elsa_tainted.png" bSkinParent="Elsa"
-            portrait="playerportrait_elsa_b.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="playername_elsa.png"
+            portrait="playerportrait_elsa_b.png" bigportrait="playerportrait_elsa_b.png" nameimage="playername_elsa.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 
     <!-- Бель -->
     <player name="Belle" skin="character_belle.png"
-            portrait="playerportrait_belle.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="playername_belle.png"
+            portrait="playerportrait_belle.png" bigportrait="playerportrait_belle.png" nameimage="playername_belle.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
     <player name="Belle" skin="character_belle_tainted.png" bSkinParent="Belle"
-            portrait="playerportrait_belle_b.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="playername_belle.png"
+            portrait="playerportrait_belle_b.png" bigportrait="playerportrait_belle_b.png" nameimage="playername_belle.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 
     <!-- Венелопа -->
     <player name="Vanellope" skin="character_vanellope.png"
-            portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="playername_vanellope.png"
+            portrait="playerportrait_isaac.png" bigportrait="playerportrait_isaac.png" nameimage="playername_vanellope.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
     <player name="Vanellope" skin="character_vanellope.png" bSkinParent="Vanellope"
-            portrait="PlayerPortrait_01_Isaac.png" bigportrait="PlayerPortraitBig_01_Isaac.png" nameimage="playername_vanellope.png"
+            portrait="playerportrait_isaac.png" bigportrait="playerportrait_isaac.png" nameimage="playername_vanellope.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 </players>
