@@ -8,7 +8,7 @@
   Кожному персу потрібен portrait / bigportrait / nameimage, інакше гра крашиться на запуску.
   portrait = лежача принцеса, гра показує її І на екрані VS з босом, І на переході між поверхами.
   Береться з resources/gfx/ui/stage/ (portraitroot), порчена: *_b.png. bigportrait дублює portrait
-  (так роблять робочі моди). nameimage: resources/gfx/ui/boss/playername_*.png. Венелопа поки з ванільним playerportrait_isaac.png. Коли будуть свої PNG, кладіть їх
+  (так роблять робочі моди). nameimage: resources/gfx/ui/boss/playername_*.png. У Венелопи немає _b, порчена використовує звичайний. Коли будуть свої PNG, кладіть їх
   у resources/gfx/ui/boss/ і resources/gfx/ui/stage/ та оновлюйте назви тут.
   Порчена версія: bSkinParent="<ім'я звичайної версії>" (саме так, з великими S і P,
   інакше гра це ігнорує).
@@ -65,9 +65,9 @@
 
     <!-- Венелопа -->
     <player name="Vanellope" skin="character_vanellope.png"
-            portrait="playerportrait_isaac.png" bigportrait="playerportrait_isaac.png" nameimage="playername_vanellope.png"
+            portrait="playerportrait_vanellope.png" bigportrait="playerportrait_vanellope.png" nameimage="playername_vanellope.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
     <player name="Vanellope" skin="character_vanellope.png" bSkinParent="Vanellope"
-            portrait="playerportrait_isaac.png" bigportrait="playerportrait_isaac.png" nameimage="playername_vanellope.png"
+            portrait="playerportrait_vanellope.png" bigportrait="playerportrait_vanellope.png" nameimage="playername_vanellope.png"
             costume="-1" skinColor="-1" coins="0" bombs="1" keys="0" hp="6" armor="0" black="0" items="" />
 </players>
