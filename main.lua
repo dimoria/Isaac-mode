@@ -29,7 +29,6 @@ local ITEM = {
 }
 if ITEM.POISON_APPLE == -1 then Isaac.DebugString("[Princesses] Not found: item Poisoned Apple") end
 
-
 ------------------------------------------------------------
 -- 2. Допоміжні функції
 ------------------------------------------------------------
