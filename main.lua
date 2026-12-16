@@ -343,3 +343,17 @@ if ITEM.POISON_APPLE ~= -1 then
         tear.Color = APPLE_COLOR
     end)
 end
+
+-- Іконка яблука на постаменті 
+if ITEM.POISON_APPLE ~= -1 then
+    mod:AddCallback(ModCallbacks.MC_POST_PICKUP_UPDATE, function(_, pickup)
+        if pickup.SubType ~= ITEM.POISON_APPLE then return end
+        local data = pickup:GetData()
+        if data.appleSprite then return end
+        local sprite = pickup:GetSprite()
+        sprite:ReplaceSpritesheet(1, "gfx/items/collectibles/poisoned_apple.png")
+        sprite:LoadGraphics()
+        data.appleSprite = true
+    end, PickupVariant.PICKUP_COLLECTIBLE)
+end
+
