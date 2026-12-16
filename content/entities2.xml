@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- id="3" = EntityType.ENTITY_FAMILIAR; variant гра призначає сама за name.
+     anm2 лежать у resources/gfx/characters/ (поруч із волоссям). -->
+<entities anm2root="gfx/characters/" version="5">
+    <entity id="3" name="Olaf Familiar" anm2path="olaf.anm2"
+            baseHP="0" stageHP="0" boss="0" champion="0" collisionDamage="0"
+            collisionMass="3" collisionRadius="13" friction="1"
+            numGridCollisionPoints="0" shadowSize="11" />
+    <entity id="3" name="Mushu Familiar" anm2path="mushu.anm2"
+            baseHP="0" stageHP="0" boss="0" champion="0" collisionDamage="0"
+            collisionMass="3" collisionRadius="13" friction="1"
+            numGridCollisionPoints="0" shadowSize="11" />
+</entities>
