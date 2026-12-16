@@ -1,4 +1,8 @@
 <items gfxroot="gfx/items/collectibles/" version="1">
 <!--  Отруйне яблуко: усі сльози отруйні (логіка в main.lua)  -->
-<passive name="Poisoned Apple" description="One bite is enough" gfx="poisoned_apple.png" quality="2"/>
+<passive name="Poisoned Apple" description="One bite is enough" gfx="gfx/items/collectibles/poisoned_apple.png" quality="2"/>
+<!--  Олаф: фамільяр, льодяні сльози (фамільяр "Olaf Familiar" з entities2.xml)  -->
+<passive name="Olaf" description="Likes warm hugs" gfx="gfx/items/collectibles/olaf.png" cache="familiars" tags="baby" quality="1"/>
+<!--  Му Шу: фамільяр, вогняні сльози (фамільяр "Mushu Familiar" з entities2.xml)  -->
+<passive name="Mushu" description="Little guardian dragon" gfx="gfx/items/collectibles/mushu.png" cache="familiars" tags="baby" quality="1"/>
 </items>
