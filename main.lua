@@ -133,7 +133,6 @@ define(P.SNOW_WHITE, {
 })
 define(P.SNOW_WHITE_T, {
     hair = HAIR.SNOW_WHITE,
-    -- TODO: заміни на кастомне "Отруйне яблуко"
     items = { CollectibleType.COLLECTIBLE_SCORPIO },
 })
 
