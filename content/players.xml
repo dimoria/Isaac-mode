@@ -1,15 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  УВАГА: назви атрибутів звірити з оригінальним content/players.xml
-  (розпакований resources гри або приклад мода). Стати, предмети і серця
-  свідомо винесені в main.lua, щоб XML лишався мінімальним.
+  Стати, предмети і серця свідомо винесені в main.lua, щоб XML лишався мінімальним.
   Порчена версія: у Lua шукається через Isaac.GetPlayerTypeByName(name, true).
 
   Кожному персу потрібен portrait / bigportrait / nameimage, інакше гра крашиться на запуску.
   portrait = лежача принцеса, гра показує її І на екрані VS з босом, І на переході між поверхами.
   Береться з resources/gfx/ui/stage/ (portraitroot), порчена: *_b.png. bigportrait дублює portrait
-  (так роблять робочі моди). nameimage: resources/gfx/ui/boss/playername_*.png. У Венелопи немає _b, порчена використовує звичайний. Коли будуть свої PNG, кладіть їх
-  у resources/gfx/ui/boss/ і resources/gfx/ui/stage/ та оновлюйте назви тут.
+  (так роблять робочі моди). nameimage: resources/gfx/ui/boss/playername_*.png.
+  У Венелопи немає _b, порчена використовує звичайний.
   Порчена версія: bSkinParent="<ім'я звичайної версії>" (саме так, з великими S і P,
   інакше гра це ігнорує).
   Нового перса додаємо сюди тільки тоді, коли його PNG скіна вже лежить

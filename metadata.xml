@@ -1,7 +1,7 @@
 <metadata>
     <name>Disney Princesses of the Basement</name>
     <directory>princesses_of_the_basement</directory>
-    <description>Disney princesses as playable characters (normal and tainted), plus familiars, items and enemies.</description>
-    <version>0.1</version>
+    <description>Disney princesses as playable characters (normal and tainted), plus familiars and items.</description>
+    <version>1.0</version>
     <visibility>Private</visibility>
 </metadata>
