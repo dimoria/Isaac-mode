@@ -19,8 +19,6 @@
   (порчена: charactermenualt.anm2 і characterportraitsalt.anm2).
   Ім'я на екрані смерті: content/gfx/death screen.anm2 (+ "death screen alt.anm2"
   для порченої), спрайт deathnames.png поруч.
-  ЗАГЛУШКИ скінів названі *.placeholder.png (сірі копії). Коли додаєте справжній арт:
-  збережіть його без ".placeholder" і оновіть skin="" нижче.
 -->
 <players root="gfx/characters/costumes/" portraitroot="gfx/ui/stage/" bigportraitroot="gfx/ui/stage/" nameimageroot="gfx/ui/boss/">
     <!-- Білосніжка -->
